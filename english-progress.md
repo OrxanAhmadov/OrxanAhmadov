@@ -18,8 +18,10 @@ Real study days so far: 3 (not a week).
 ## Verified (produced by Orxan)
 - I like coffee. / My name is Orxan. / I am from Azerbaijan. / I like stone.
 
+- Test 1: went, watched, "Where are you from?", is/like fill-ins, wall, window, "I am thirty one years old".
+
 ## Not yet verified
-- Lessons 1, 2, 4, 5, 6, 7, 9 tasks not answered.
+- Lesson 5 (daily life), lesson 6 (video opening sentences), lesson 8 dialogue as speech.
 
 ## Known weak points
 - Typing: dotless "i" instead of capital I. Spelling: coffe -> coffee.
@@ -28,4 +30,5 @@ Real study days so far: 3 (not a week).
 ## Tests
 | Date | Test | Score | Notes |
 |---|---|---|---|
-| (next) | Test 1 (lessons 1-9) | - | - |
+| 2026-12-01 | Test 1 (lessons 1-9) | ~72% (below 80%) | Weak: "am going to" + missing verb (make), roof=dam / brick=kərpic, "work at Stoneman", spelling (house, coffee, window). Q10 unanswered. |
+| next | Test 1b (5 weak-spot questions) | - | Pass -> Lesson 10 |
